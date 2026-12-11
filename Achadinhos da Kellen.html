@@ -1,93 +1,250 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Achadinhos da Kellen: uma seleção carinhosa de utensílios, acessórios e produtos para confeitaria e cozinha criativa.">
-  <meta name="theme-color" content="#f7eee6">
-  <title>Achadinhos da Kellen | Cozinha criativa & confeitaria</title>
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <style>
-    :root{--cream:#fbf7f2;--paper:#fffdfa;--rose:#ead4c8;--rose-dark:#bd8f7c;--brown:#62483d;--muted:#8d776c;--sage:#89977b;--line:#eee3da;--shadow:0 12px 32px rgba(92,65,51,.09)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Georgia,'Times New Roman',serif}a{color:inherit}.topline{height:5px;background:linear-gradient(90deg,#d8b9a8,#f0dfd4,#aab49c)}
-    header{background:rgba(255,253,250,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}.nav{max-width:1160px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand-mark{width:45px;height:45px;border-radius:50%;background:#f1e2d8;display:grid;place-items:center;font-size:24px}.brand strong{display:block;font-size:19px}.brand small{font:11px Arial,sans-serif;color:var(--muted);letter-spacing:1.2px;text-transform:uppercase}nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;font:13px Arial,sans-serif;color:#735b50}nav a:hover{color:#b77e68}
-    .hero{max-width:1160px;margin:28px auto 24px;padding:0 22px}.hero-inner{min-height:340px;border-radius:24px;overflow:hidden;background:linear-gradient(100deg,rgba(54,39,32,.72),rgba(54,39,32,.12)),url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1800&q=85') center 52%/cover;display:flex;align-items:center;padding:45px 7%;color:white}.hero-copy{max-width:540px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#f4dfd1}h1{font-size:clamp(36px,6vw,60px);line-height:1.04;font-weight:normal;margin:13px 0}.hero p{font:15px/1.7 Arial,sans-serif;max-width:440px;color:#fff8f2}.hero-btn{display:inline-block;margin-top:12px;padding:13px 21px;border-radius:30px;background:#f5e5da;color:#62483d;text-decoration:none;font:bold 12px Arial,sans-serif;letter-spacing:.3px}.hero-btn:hover{background:#fff}
-    main{max-width:1160px;margin:auto;padding:0 22px 55px}.intro{text-align:center;margin:42px auto 26px;max-width:650px}.script{font-style:italic;color:#b17e6b;font-size:19px}h2{font-size:30px;font-weight:normal;margin:7px 0 10px}.intro p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
-    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.category{padding:0;border:1px solid var(--line);background:var(--paper);border-radius:17px;overflow:hidden;text-align:left;cursor:pointer;transition:.2s;box-shadow:0 3px 12px rgba(92,65,51,.025);color:var(--brown)}.category:hover,.category.active{transform:translateY(-3px);border-color:#d5b6a5;box-shadow:var(--shadow)}.category.active .category-name{background:#fff4ec}.category img{display:block;width:100%;height:125px;object-fit:cover;background:#f1e2d8}.category-name{display:block;padding:12px 13px 14px;font:13px Arial,sans-serif;font-weight:600;min-height:43px}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:54px 0 18px}.section-head h2{margin:0}.section-head p{font:13px Arial,sans-serif;color:var(--muted);margin:7px 0 0}.search{width:min(290px,100%);border:1px solid var(--line);background:white;border-radius:30px;padding:12px 16px;font:13px Arial,sans-serif;color:var(--brown);outline:none}.search:focus{border-color:var(--rose-dark)}
-    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.product{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 5px 20px rgba(92,65,51,.035);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.product:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.product-art{height:205px;position:relative;background:#f1e2d8;overflow:hidden}.product-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.product:hover .product-art img{transform:scale(1.04)}.product-body{padding:17px;display:flex;flex-direction:column;flex:1}.tag{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#a77b69}.product h3{font-size:19px;font-weight:normal;margin:8px 0}.product p{font:13px/1.55 Arial,sans-serif;color:var(--muted);margin:0 0 17px}.product-link{margin-top:auto;display:block;text-align:center;background:var(--sage);color:white;border-radius:24px;padding:12px;text-decoration:none;font:bold 12px Arial,sans-serif;letter-spacing:.4px}.product-link:hover{background:#78866b}.product-link.disabled{background:#e8ded6;color:#806b5f}.empty{grid-column:1/-1;text-align:center;padding:36px 15px;color:var(--muted);font:14px Arial,sans-serif;background:#fffdfa;border:1px dashed #dfcfc4;border-radius:16px}
-    .tip{margin:45px 0 0;padding:26px;border-radius:18px;background:#f0e7df;display:flex;align-items:center;gap:18px}.tip-icon{font-size:35px}.tip h3{font-size:21px;font-weight:normal;margin:0 0 6px}.tip p{font:13px/1.6 Arial,sans-serif;color:#806b5f;margin:0}footer{background:#6b5145;color:#fff7f0;text-align:center;padding:30px 20px}footer strong{font-size:20px;font-weight:normal}footer p{font:12px/1.6 Arial,sans-serif;color:#eadbd2;max-width:650px;margin:10px auto}footer small{font:11px Arial,sans-serif;color:#d8c5ba}
-    @media(max-width:760px){.nav{align-items:flex-start}.nav nav{justify-content:flex-end;gap:10px 14px}.nav nav a{font-size:12px}.hero-inner{min-height:300px;padding:32px 8%}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}.category img{height:115px}}
-    @media(max-width:520px){.nav{padding:11px 15px;flex-wrap:wrap}.nav nav{width:100%;justify-content:space-between}.hero,main{padding-left:15px;padding-right:15px}.hero{margin-top:15px}.hero-inner{min-height:320px}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.products{grid-template-columns:1fr}.product-art{height:220px}.tip{align-items:flex-start}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d62e66">
+<title>Achadinhos da Kellen 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--framboesa:#d62e66;--morango:#ff5c7c;--blush:#ffe3ee;--rosa:#ffc2d9;--papel:#fffafb;--ameixa:#3a1830;--suave:#8d6478;--manteiga:#ffd84d;
+--f:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:linear-gradient(160deg,var(--framboesa),var(--morango) 55%,#ff9cba);min-height:100%}
+body{margin:0;font-family:var(--f);color:var(--ameixa)}
+.tela{max-width:480px;min-height:100vh;margin:0 auto;background:var(--papel);position:relative}
+@media(min-width:520px){.tela{margin:24px auto;min-height:calc(100vh - 48px);border-radius:36px;overflow:hidden;box-shadow:0 30px 70px rgba(58,24,48,.35)}}
+
+/* cabeçalho */
+.hero{position:relative;overflow:hidden;color:#fff;padding:28px 20px 70px;background:linear-gradient(125deg,#c21f5a,#ff5c7c 45%,#ff9cba 75%,#ffb86b);background-size:220% 220%;animation:fluxo 14s ease-in-out infinite}
+@keyframes fluxo{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.deco{position:absolute;pointer-events:none;animation:flutua 6s ease-in-out infinite}
+.deco svg{display:block;width:100%;height:100%}
+@keyframes flutua{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(calc(var(--r,0deg) + 8deg))}}
+.perfil{position:relative;z-index:1;display:flex;gap:18px;align-items:center}
+.foto{position:relative;flex:none;width:96px;height:96px;border-radius:50%}
+.foto::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(var(--manteiga),#fff,var(--rosa),var(--manteiga));animation:gira 7s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.foto img{position:relative;width:100%;height:100%;border-radius:50%;border:4px solid #fff;background:#fff;object-fit:cover;display:block;box-shadow:0 8px 22px rgba(90,10,40,.35)}
+.nums{flex:1;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.nums div{background:rgba(255,255,255,.22);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:5px 14px;font-size:13px;font-weight:600}
+.nums b{font-weight:800;font-size:15px}
+.bio{position:relative;z-index:1;padding-top:16px}
+.bio h1{margin:0;font-size:25px;font-weight:800;letter-spacing:-.3px;text-shadow:0 2px 12px rgba(90,10,40,.35)}
+.bio p{margin:4px 0 0;font-size:13.5px;line-height:1.5;opacity:.96}
+.onda{position:absolute;left:0;right:0;bottom:-1px;height:44px;overflow:hidden;z-index:1}
+.onda svg{position:absolute;left:0;bottom:0;width:200%;height:100%}
+.onda .o1{fill:rgba(255,250,251,.5);animation:desliza 9s linear infinite}
+.onda .o2{fill:var(--papel);animation:desliza 15s linear infinite reverse}
+@keyframes desliza{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.hero,.deco,.foto::before,.onda svg{animation:none}}
+
+/* destaques (temas) */
+.destaques{display:flex;gap:16px;overflow-x:auto;padding:6px 20px 16px;scrollbar-width:none;cursor:grab;touch-action:pan-x}
+.destaques::-webkit-scrollbar{display:none}
+.dt{flex:none;width:68px;background:none;border:0;padding:0;font:600 11px/1.25 var(--f);color:var(--ameixa);text-align:center;cursor:pointer}
+.dt .aro{width:64px;height:64px;border-radius:50%;padding:3px;background:var(--rosa);margin:0 auto 6px;transition:background .2s}
+.dt i{font-style:normal;width:100%;height:100%;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-size:26px;border:2px solid #fff}
+.dt.on .aro{background:linear-gradient(135deg,var(--framboesa),var(--manteiga))}
+.dt.on i{background:var(--framboesa)}
+.dt.on span{color:var(--framboesa);font-weight:800}
+.dt:focus-visible .aro{outline:3px solid var(--ameixa);outline-offset:2px}
+
+/* busca */
+.barra{position:sticky;top:0;z-index:5;padding:8px 16px 10px;background:rgba(255,250,251,.94);backdrop-filter:blur(8px);border-top:1px solid var(--blush);border-bottom:1px solid var(--blush)}
+.busca{width:100%;border:0;border-radius:14px;background:var(--blush);padding:11px 16px;font:500 14px var(--f);color:var(--ameixa);outline:none}
+.busca::placeholder{color:var(--suave)}
+.busca:focus{box-shadow:0 0 0 2px var(--framboesa)}
+
+/* feed 3 colunas, sem espaço, como no Instagram */
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding-top:2px}
+.post{position:relative;aspect-ratio:1/1;display:block;overflow:hidden;color:#fff;text-decoration:none;background:var(--blush)}
+.post:focus-visible{outline:3px solid var(--ameixa);outline-offset:-3px}
+.post .fundo{position:absolute;inset:0;display:grid;place-items:center;font-size:40px}
+.post img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8% 8% 26%;background:#fff;transition:transform .25s}
+.post:hover img{transform:scale(1.05)}
+.nome{position:absolute;left:0;right:0;bottom:0;padding:18px 7px 6px;font-size:10.5px;font-weight:600;line-height:1.25;background:linear-gradient(transparent,rgba(58,24,48,.88));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.preco{position:absolute;top:6px;left:6px;background:var(--manteiga);color:var(--ameixa);font-weight:800;font-size:11px;padding:3px 8px;border-radius:12px;box-shadow:0 2px 6px rgba(58,24,48,.25)}
+.vazio{grid-column:1/-1;text-align:center;padding:48px 24px;color:var(--suave);font-size:14px}
+@media(min-width:520px){.nome{font-size:11.5px;padding:22px 9px 8px}.post .fundo{font-size:52px}.preco{font-size:12.5px}}
+
+footer{padding:22px 24px 30px;margin-top:2px;background:var(--framboesa);color:#fff;text-align:center;font-size:11.5px;line-height:1.7}
+footer strong{display:block;font-size:15px;margin-bottom:4px}
+</style>
 </head>
 <body>
-  <div class="topline"></div>
-  <header><div class="nav">
-    <a class="brand" href="#inicio"><span class="brand-mark">🌷</span><span><strong>Achadinhos da Kellen</strong><small>cozinha criativa & confeitaria</small></span></a>
-    <nav aria-label="Navegação principal"><a href="#categorias">Categorias</a><a href="#produtos">Achadinhos</a><a href="#sobre">Sobre a página</a></nav>
-  </div></header>
-  <section class="hero" id="inicio"><div class="hero-inner"><div class="hero-copy">
-    <div class="eyebrow">Um carinho para sua cozinha</div><h1>Pequenos achados,<br>grandes criações.</h1>
-    <p>Uma seleção especial de utensílios, acessórios e ideias para deixar seus momentos de confeitaria ainda mais gostosos e criativos.</p>
-    <a class="hero-btn" href="#categorias">ENCONTRE SEU PRÓXIMO ACHADINHO</a>
-  </div></div></section>
-  <main>
-    <section class="intro" id="categorias"><div class="script">Feito para quem ama criar</div><h2>Explore por categoria</h2><p>Inspirações e produtos para facilitar sua rotina e dar vida às suas delícias.</p></section>
-    <div class="categories" id="categoryList">
-      <button class="category active" data-category="todas"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="Mesa com ingredientes e preparos"><span class="category-name">Todos os achadinhos</span></button>
-      <button class="category" data-category="cortadores"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80" alt="Biscoitos caseiros decorados"><span class="category-name">Cortadores e carimbos</span></button>
-      <button class="category" data-category="eletros"><img src="https://images.unsplash.com/photo-1578643463396-0997cb5328c1?auto=format&fit=crop&w=700&q=80" alt="Batedeira de cozinha"><span class="category-name">Batedeiras e eletros</span></button>
-      <button class="category" data-category="utensilios"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=80" alt="Utensílios de cozinha"><span class="category-name">Utensílios</span></button>
-      <button class="category" data-category="formas"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes e formas de confeitaria"><span class="category-name">Formas e moldes</span></button>
-      <button class="category" data-category="texteis"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80" alt="Cozinha acolhedora em tons neutros"><span class="category-name">Panos e aventais</span></button>
-      <button class="category" data-category="embalagens"><img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=700&q=80" alt="Presentes embalados com cuidado"><span class="category-name">Embalagens</span></button>
-      <button class="category" data-category="organizacao"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=700&q=80" alt="Cozinha organizada"><span class="category-name">Organização</span></button>
+<div class="tela">
+
+<header>
+  <div class="hero">
+    <div class="deco" style="top:14px;right:22px;width:34px;height:34px;--r:12deg"><svg viewBox="0 0 24 24"><path fill="rgba(255,255,255,.55)" d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div><div class="deco" style="top:84px;right:78px;width:22px;height:22px;animation-delay:-2s"><svg viewBox="0 0 24 24"><path fill="#ffd84d" d="M12 2l2.6 6.4L21 9l-5 4.4L17.5 20 12 16.6 6.5 20 8 13.4 3 9l6.4-.6z"/></svg></div><div class="deco" style="top:120px;right:14px;width:46px;height:46px;--r:-10deg;animation-delay:-4s"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="rgba(255,230,190,.8)"/><circle cx="8" cy="9" r="1.4" fill="#c21f5a"/><circle cx="15" cy="8" r="1.2" fill="#c21f5a"/><circle cx="14" cy="15" r="1.5" fill="#c21f5a"/><circle cx="8.5" cy="15" r="1" fill="#c21f5a"/></svg></div><div class="deco" style="bottom:78px;right:90px;width:30px;height:30px;animation-delay:-1s"><svg viewBox="0 0 24 24"><g fill="rgba(255,255,255,.55)"><circle cx="12" cy="5.5" r="4"/><circle cx="18.5" cy="10" r="4"/><circle cx="16" cy="18" r="4"/><circle cx="8" cy="18" r="4"/><circle cx="5.5" cy="10" r="4"/></g><circle cx="12" cy="12" r="3.2" fill="#ffd84d"/></svg></div><div class="deco" style="bottom:96px;left:150px;width:18px;height:18px;--r:-15deg;animation-delay:-3s"><svg viewBox="0 0 24 24"><path fill="rgba(255,216,77,.75)" d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div><div class="deco" style="top:16px;left:150px;width:16px;height:16px;animation-delay:-5s"><svg viewBox="0 0 24 24"><path fill="rgba(255,255,255,.7)" d="M12 2l2.6 6.4L21 9l-5 4.4L17.5 20 12 16.6 6.5 20 8 13.4 3 9l6.4-.6z"/></svg></div>
+    <div class="perfil">
+      <div class="foto"><img id="logo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCADAAMADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6pooooAKKKKACiisnX/EFhoaILt2e5l/1NtCu+WU/7Kj+Z496CoQlN8sVdmtWNrXibSdHcRXt2v2lvu28QMkrfRFya5u4l17XTm8mbR7Bultavmdh/ty/w/RfzqfTtL0/SYn+x28UAPLyH7zepZjyfqTWkKMpa7I74YOMf4ru+y/z/wArj5fE2tXv/IJ0VbaI9JtSl2n/AL9pk/mRVZ7bXrzm+8QzRKesdjAkQ/76O5v1rjPEPxUs7W6az0G1bUrkHbvGRHn2xy34VlDxb8QpR5sWgARddv2Zun4tmp5qMXbWXp/wD1qeW1FHmUIx9bX/ABv+h6C/hiymOb2fUbw9/PvZWz+AIFMPg3w6fvaRasfV13H9a4ey+K11ZXCweJdFmtmPBeMFSP8AgLdfwNei6Hrmna5a+fpd1HOg+8Bwyn0I6it6UqFTSKQq1LFYdXldLunp+BTHg3w6Pu6RaofVFKn9Kenhiyh5sp9Rs27GC9kXH4EkVR8U+OtF8Os0VxObi7H/AC7wYZh/vHoPxri/+FjeKNWYnQPDxMXZijyfqMCpqVKEXy2u/JF0sPi60ee7t3b0/E9IS2160ObHxDNIo6R30CSj/vobW/WrMXibW7HH9raKl1F3m02Xcf8Av2+D+RNeXN478aaUPN1jw+GgHLHyXTA+oJArsvB3jrS/E/7qAm2vQMm3lPJ/3T3/AJ1EXRqO0bp/13M6+AnGPPOClHurfp+p3Oi+JtJ1hzFZ3ai5H3reUGOVfqjYNbNcXqek2OqIFvraOUryrkYdD6qw5B+lVreXXtCwbOc6xYDrbXT4nUf7Ev8AF9G/OiVGUfM8ueDhL+E9ez/z/wA7He0Vk6B4gsNcRxaSMlzF/rraZdksR/2lP8+nvWtWd7nBOEoPlkrMKKKKCQooooAKKKKACiiuI17V7jXbybSdFmeCyiYx3t/GeSe8UR/verdug56GrdkbUaMq0rLbq+xZ1vxNPc3cumeGRHLcxnbcXrjdDbH0/wBt/wDZ6Dv6VU0nR4NPeSctJc303+uu5zukk/HsPYcCrdhZ2+n2kdrZwrDBGMKqjj/9fvViuylRUdXuenFRpx5Kei/F+v8AkFeU/FTW7zUtVtvCeik+dOQLgqcZzyEz6Y5Neq9OteQ/CqP+2fHfiDWrgbnjLBCexdiP/QVxUYlt8tJfa/I78BGMOevJX5F+L0R3ng7wjp/hmxRLaNZLwj97csPmc+3oPaujpMgdTTDNEDguufrXRCEYLlitDiqVJVZOc3dsh1LT7TU7ZrfULaK4hPVZFzXmmr/C+5tb83XhLU2sd42tG7sCoPYMOSPY16mrq33WBp1RUoQqfEjWhi6uH/hvTt0+48/8JfDPTdJIuNV26lfZ3EuP3an2B6n3Nd8qhFCoAqjgAcAUtNaRF+8wFOnSjTVooitXqV5c1R3HEZGD0ry/4meCkiibX/DyG1vrY+bKkPyhgOd6gdGHX3r01Zo2OFdT+NOYLIhVsFWGCPUUqtKNWNmVh8RPDzU4fNdzm/h74k/4Sbw9Hcy4F3EfKnUf3h3HsRzXTV5D8LQdH+IPiDRVJEHzlV/3G4/Rq9eqMNNzpq+60NMdRjSrNQ2eq9GZuq6RBqDxzhpLa+h/1N3Adskf49x6g5Bq1oniW4truLTPEwjjuZDtt71BiG5Pof7j/wCyeD29KsVXv7O31C0ltbyJZoJBhkYcH/6/vVVaKlqtzlko1I8lTb8V6f5HXUVxGg6vcaFdw6TrczzWUreXZX8hyQe0Up/vejd+h569vXE9HZnmV6EqMrPbo+4UUUUGIUUVk+KdZXRNIkuVTzrlyIraEdZZW4Vf6n2BoKhBzkox3ZjeL9WnubweH9IlaO5kTfeXKdbaI9h/tt0HoMn0osLOCws4bWzjWKCJdqqP89fequg6c2n2bG5k8++uHM11Of8AlpIep+g6AdgBWnXZRpcqu9z11GNOPs4bL8X3/wAgooorcQ1xuQr6jFeOfBq7+w3uv2pVnuWlQJGo+ZiGYYFexyOEQsegGa8c8O36+Fvi+1xPEUsdUD+UxHZzwR/wNSPxrixT5JQn2/U9DCXnRrUo7tXXy1PX49EeRBNrd2Ygf+WELYA9i3U/hQdN8OdDas3+0Wcn880y4neeVnlYlj+lQ0O71bPKVFvWUtSV/DljP82j6jPazdkZvMX8m5/I1l3d9qGguE1u3zCx2pcwgsjH0PcH2NaAOCCOorQttVmiTZIBKvbd1ppyjsw9nOHwu/qUrWx1LU1EjH7BakZBcZkI+nb8fyqf+yNEi4uXmu5O5eRj+gwKS8vZrone2E/ujpVWhuUt2CpTlrN/cWG0fw/PlY0ltnPR45GUj9cVmana6l4eQ3SynUNLHLvj95EPUgdR7irdF5ryaDpF7d3RDW0UTNtPc44H4nApXcNbj9jNNKm7+R5b4GmXUfjFrN5Acw+XKQR0Iyor2GvEvg7K9nqst3dQmNdSDCJ8YVtrfMB+JFe2A5GRVYLWnfu2z1Mzkvb8i+ykvuQtFFFdZ55Xv7ODULOW1u4xJBKu1lPf/wCvR4Q1ae3uzoGrymS5jQvaXLdbmIdj/tr0PqMH1qxWZrunNqFqpt5PJvrdhNaz/wDPOQdD9D0I7gmsK1PmV1uNxjUj7Oez/B9/8zuaKyfC2srrekJclPKuUYxXMOeYpV4Zf6j2IrWrjTueRODhJxlugrgp5jrvi2e6+9YaUWtrf0acj94/4fcH/Aq6XxfqjaP4eu7qEbrnaIrdf70rnag/MisPQ7BdL0q2s1O4xLh3PV2PLMfqSTWlGHNP0O7Bw5Yur30X6/5fMvUUGiu86AooooAzPEcxg0i4deoQ4rm/jD4V+2+EdLnsYyb7TosrtHzMgA3D655re8WqW0K629QhNbmoyC40vTrhDlJIlYH6qDXJiY8/usKVaVDEQqR6HA/DnxOniLREEzj+0LcBJ17t6OPY/wA66yvKPGegX3hXWP8AhJfDQ22+czwgZCZ65H9w/pXdeEvE1l4lsPOtW2ToB50DH5kP9R6GuelUafs57r8T0sVh4te3o/A/wfZm7RRRXQcIUUUUCCvKfiPqs3iLXLXwvop8wCQee6njf6fRRkn3rT+IHjY2rnRvD5M+qSny2ePnyyey+rfyrS+HXhBfD1o1ze7ZNVuB+8br5Y67QfX1Peuao/av2cdup6mHgsJD6xV+L7K/X0LvjXS7bQ/B/hRrFdq2N0kIOOWDq24n6sAa620ffbxt6qDXN/F6UJ4X0Cz/AOWs+oRED2VWJ/pXQ6eu20iB/uiuvD6XR4dOTldvuyzRRRXSahRRRQBkQTf2F4sguvu2Oqlba49FnA/dv+P3D/wGu9ri9bsF1TSrmzc7TKhCsOqMOVYe4IBrc8Iao2seHrS6mG252mK4X+7Kh2uPzBrhrR5Z+phjIc0VV7aP9P8AL5GJ4vk+2+KNF00cxW6vqEo9x8kf6sx/4DV2sm0f7X4t8Q3h5EckdlGfQIm5v/HnP5VrVvho2jfudCXLCMOy/PX9QooorcQUUUUAV7+ET2ksZ6MpFV/BkxvvC0mnuf8AStOkMJB67Ryh/wC+ePwrQwSDgEgda5a7um8L+JY9XAY6fOBDeKB0Xs//AAE/pmsa0bq6MqsW1eO6NtlDKVYAqRggjORXl/ijwLeaXf8A9s+DJHhmT5mtkPPvs9R/smvX9TtlQrcwENbygMrKcjn+hqhXNKEai1O3CYuVL34bPddH6nn3hP4jWt6wstfUWF+p2FmGI2Pvn7p9jXoCkMoZSCp5BByDXPeKPB+leI1LXUXlXWMLcRYD/j/eH1rhDo3jXwcxTRZjqFieFRV3hc99h5X8OKy5qlP4ldeR3exw+J1pS5Jdnt8mepalqFpplq1zf3EdvCvVnOPwHqa8w1rxpqvim6bSfB9vKkbcPcEYYr65/gHv1qSw8A6xr92t94xv5B6QK25h7Z+6o+lelaRpVlpFottpttHBCOyjk+5PUn60WqVfJfiC+r4TX45/+Sr/ADOb8D+CbXw4guZ2FzqjD5piOEz2X/Hqa7a0hNxOkY7nn6VDxR4i1q38GeGbjVLsB7t/3dtBnmWQ/dUfzPoAa1UY042ieZi8TOo3ObvJnJeOLn+3vidYaZbndbaPFukx082TBx+ChfzruY1CooHYYrh/hro1xb282pam3maheuZ5pD1LMcmu6rqow5Y6mMI8sUgooorUsKKKKACqXhCQ2XijWtNPEVwqahCPc/JJ+qqf+BVdrJu3+yeLfD14OFkkkspD7Om5f/HkH51hiY3jfsNx54Sh3T/DX9CDwc3naZPdk5N1eXE+fXMjAfoBW7XP+Af+RM0hv70Ab8yT/Wugq6P8OPoaV1apJeYUUUVoZBQoyQM496Ko63dfYtGvrnONkLY+pGB+pFTOXLFscYuTUVuzhZ9e1DV/FNrHYTSQwicJEiMQCueWb1yOa9A1G1jvIJYpFDI4Iwa4X4aWHmXtxfOMrAnlof8Aabr+mfzr0KuTBqUoucnuehmfs4VVSpqyirfM5Tw9rLeFbn+w9dJbRZTttbl+kJJ+4x/u+h7fSuq1Cxa2O9PngPIYdvrWT4oTT/7Imk1VA8AGNndz2UfWsDw/4ym0nRIHk05ptJilMEscJZmhXAKsu4nIHIIz6Y9KU2oT5UeZ9XqRi68F7t9TqKiu7mOztJ7qbmKFC7AHr6D8TgVo2gsNbslv9BuoriBuyt0Poe4Psa4n4iXr28EGlqCJZT5sq99o4Uficn8BUzqcsW0dGDisVUVNdd/JdTMsPGGotqcX2po3tZJAGhEYAVSex65Fd1qE6afa3VxPkpbqWIH8RzgD8TgV55Do23xPpmmAZmzGZ/Zj8zD8BgV0PxRu/Ikg0qBi8sh8+fHf+6v8z+Vc8Kkoxk2eriqFGriKVOirKSu/TuZei+MtRXW7ZrswyWzygNF5YAUE4+U9eKYlpqfjbxhLqmuRmGxspHhs7TORGAcFj6s2OT9BVa30kReLNP03rJGY2nI/vD52H4Dj8K9OhiSIHYoG4ljj3rbCRc7uXQ5s1p0FUhKjG11/wwsMaxRhFGABipKKK9I80KKKKACiiigArC8Yv5GlwXY62t5bz59MSqD+hNbtc/4+/wCRM1dv7sBf8iD/AErOsrwfoa0FepFeYeAePBukL/dgC/kSP6V0FYfg9fJ0ue072t5cQEemJWI/Qityii/cj6BXd6kn5sKKKK0Mgrj/AIlXnk6VbWin5p5N7f7q/wD1z+ldea818Yzx6h4vFs8oS3hKQMxPC92P5k/lXJjJ8tO3c78sp8+IUntHX7v+Cdl4PsvsPh20VhiSUec/1bp+mKs63rFno9v5t253kfJEn33/AA7D3Nc3rvjWJCbfQozI/wBxZnXgdhtXv+P5VX0fwldahP8AbvEUko38+UT+8f8A3j/CPbr9KyVZ2VOirvuX9Vu3iMY+VPW3V/LoUY4tS8a6kZJP3FjEcZH3Ih6D+8xrvbbTbS209LK3iAt0HQ8lj3J9Sakke20zTmbasFpboW2IMAAdh7muB/4TTVPtn2nZGLEvt8nyxjHpu65x3oThhneesmNxq49WorlhHZf1uzTu/CdxZaj/AGh4bvpNNu2I3sn3HH+2p4YfWsywnXWfFl7rN9h7OyBuHJ6MF4RfxOOK6/xZeiw8P3kyHDSKIo/q/wD9bNeeb3TRbXSrMbrm9kWWUDv2jT/2b8RWeLlHnSReW0LwnUWjl7t+y3k/uLWl2+q6odQ1GyuWtb65l8pbodYgxzI4z3C8D/eqbRGivfEF1q92Xey05PNzI24ttG2NST1JIFdNriR+HvBjW8LDzNggDD+J3+835Zriw0n9kWejWa7ri8lE0wHcniNfwHJ+tYzhyWi/U6aH+0OdaOil7q8orf8AD8To/h/ayXd9qGtXXMkjFFb1ZuWP5YH412tZUj23hnw8N3zR2ybQBwZZD/ic/hXJaR4u1STVrb7bse0uZRHsEYGBnHynrxmuynUjh0oS3ZwzpVMbKdamvdW3oui+Wp6HRTiuCemAcZNZniDVY9F05rqVC7bgiR5xuY+/0ya7JTUVdnnwi6klCGrZoUtZHhvXItctJZUhaGSFgrqW3DkZBB/CteiE1OPNHYc4SpycJqzQUUUVRIVgePufBurr/fgKD8SB/Wt+sLxgvnaXb2o63V5bwY9cyKT+gNZ1fgfoa0HapF+ZPZp9j8W+IbM8CSSO9QezoFb/AMeQ/nWsapeL4/sXijRdS6RXCvp8p9z88f6qw/4FV01GHd427GalzwjPuvy0/QKKKK3Ec94t8RNoawR28KSXMwLAvnagBxnHc5rz7S7ObX9a8pp445rhmdnk7nqcDufavQPHsdu3huaSeMNJGyiFu6sT2/DPFeaiC5itY71VdYvM2JKvZxg9fWvIxbl7S0tUfSZTGH1duHuzel/PdHquh+H7DR1DWyGS573Egy34f3fwrXHvXPeENfGs2ZjuCBfwj95/00X++P610I549a9Gg4OCcNjwcSqsaklW+I4z4j3zmOz0q3yZLhhI4HU84Uficn8BWcumR3Gv6docOHgsV33Ug5DPwX/kFqpraX2teL70aYrPLA2EKsF2qmFzk+9dZoemweFtIuby/kDzsN87jn6ID3yf1rzrOtUcnsetKSwuHhGL95rbreXX5LRGP8T73L2dkpGfmncDtnhf0z+dSfD/AEUov9rXi/Mw224brjoX/oPxrA0onxB4vhfURuWeQu6HptAJC/TAAr02/u4dOsJrqcBYYEztHGewUfoK0pRVWbrS2ROLnLC0IYKC1e/zeyOI+Jl8r3NpYIxPlAyyD3boPy/nVzwBorQp/at2pEsgKwK3UL3f8eg9q5zQF/t3xZE2oDzBNI0si9jgE4+nAFem6lew6bYzXc+BHCvCjjJ6BR/KiilUnKtLZBjJSwtGGCgtXv8APp95x3jqaXVNasdEtT8wILem9umfov8AOk0e0hv/ABfGlrh9O0lAqt2Yr0P4sSfwrndOtNV17Uri5swWnZt0sgcIF3Z7+nWu8gitfB3hx3Zllmzlm6ebKeij/ZH8s1lC9WTqS2NMQlhqccPB3na1l3e7f5I5/wAbPNqvim20qGT5BsQAHgO3JJ9+n5U34j3iteWmmxMWS0jBYk5yxAHPvgD86zvC10E1+bVb8lzbpJcPnqzngD8SwrPMNxqWqW73JzLqEu7PsWxn+f5VnKfMm+510cOqVWCltTj98nv+B6P4PtE0zwzC83yeapuZWPYY4/JQPzqv4OvrzVrvU9RuJZBaMwihiJ+VcHPA9QMfnTfHl40drBo9iN1xeMsYReojBwB+JA/AGt3SrCPTNOgs4sFYlwWH8TdWP513U1eahHaP5nh1JXpyqz+Ko9PJXu/x0+RboooruOIKybpPtni3w9ZjkRySXkg9kTav/jzj8q1qpeEIze+KNa1I8xW6pp8R7ZHzyH82Uf8AAawxMrRt3G5ckJT7L89P1Nvxfpbax4eu7WE7bnAlt2/uyodyH8wKwtE1BdT0m2vFG0ypl0PVHHDKfoQRXa1wU8P9heLJ7UjFhqpa5tz2Wcf6xPx++P8AgVc9GXLP1OfBz5oul13X6/5/I16KKK7zc474mXBTTLO3H/LWYufoox/7NWh4a0+CXwba2l1GHiuEaRx3yzHBHuOKf4q0BtehtxDMsU0BOCykqQ2M9PpWnplk2n6ZaWjSGQwxhDJtxu+lcUabdeTktLHdLEQ+qQpRfvKTb/Q8w1Gxv/C2sRyRuRg7oJwOHHof5EV3HhbxQutXiwNZSRTKm93U5jGP1Ge1bt1aRXduYLqBJ4m52OuR9R6H3FM06wtrCAxWNusMZOWCjkn3PU0qeGlTl7svdKxGOhiaVqsf3i0ucFoF3FofjHUk1J/KVzJGXI4UlgwJ9jVu6uJPGGtJZ2pZdHtW3ySYxv8Af6noB+NdTqmgadqkiy39qWlA2iRSUJHYEjrVuysILG1WCztxDEDnaoPJ9SepNKNCfwN+6OpjaTtVin7S1vJea8zz7xKW0LxnFfQRbYfkljUdCoAVl/QirWpX0njHUoNO05ZItPjPmSu4wfdj9OgHrXaajpltqMAhvrYTIDlcggqfYjkUWFhb6dB5NnbLBGTkgA5Y+5PJo+rS5mk/dY/r9PkjLl/eRVk+nr6nnusRjwx4xiuLeLFsu2SNSfvJjaw+vWrupXc3jPU4tP0wPHYRfvHeQY5/vH+QFdrqOl2upQLFfWonRTlcggqfYjkUWFja6fb/AGeyt1gjzkqvVj6k9TS+rSu4p+6x/wBoQcYzcb1Yq1+nr6nBeBdTtdHudRt9Tk+zlgMMwJAZScr9eavWfmeL9dFzNGy6PZElEP8AGeoH1OOfQcV0eo+HNM1C6Nzd2haY/eZHKbvrjrWja2y21vHDawiKFPuqgwBRDDztySfuk1sbSk3WgnzyXXZaWdjxzTba41PUUtICd9zIN3sM5JPsOTXS+JXg0XxjpkqxM1rawxFUHUhcj8813Vtp9ra3Ek1vaQwzy/fdEwWpuo6Vaaj5f260ScxnKlgcj8u3tUrBtR31NqmaxqVU5R9yzVvU5rwlbT6lqE/iHUB88hK2y9gOmR7AcD8a64dKcqbVCqu1VAAUDAUdhjtSEEdRj6120YKnG3U82tW9tPm2WyXZdgooorUyKOt366XpVzeONxjXKoOrt0VR7kkCtzwhpTaP4etLSUg3ODLO396Vzuc/mTXNQQ/274sgtR81hpRW5uPR5z/q0/D75/4DXe1w1pc09Ohz4yfLFUvm/wBP8/mFZPinR11vSJLZX8m5QiW2mxzFKvKt/Q+xNa1FZHDCbhJSjujh9C1JtRtGFxH5N/buYbqDvHIOv4HqD3BFaNV/F+k3FtdjX9HiMlzGgS8tk63MI7j/AG16j1GR6UtheQX9nFdWkgkglXcrDv8A/X9q7aNTmVnueupRqR9pDZ/g+3+RzXiovd+J9F0t5ZEs5gGkRGK7iWPX8qvafpNxpGsXctlN/wASk27MIZJSxEgXPQ+4qp4oint/EmjaqtvNPaW4CyeUu5lwx7fQ1Y06/v8AV9dumhSeHRvs7RqJ49m5yuBjPPU5ridueV976HdLm9hHla5eV39b/n2Oe0qyTUvCep6vdzXEl/GzFJfNPGAD0/GjXby4ufA+gTTzOZWmkRn3EFgOBk/SnabPLpnhjUdGurG9F7KzBAsJKnIA6/hTtc0y6h8GaDavbytOk8jSIqligbkA46cVzvbTt+p380fbLmenPpttyvby2LXlw2HjHSofDl3LNC5BuFWYyqFzzn8OareMNLt7K+0sWhnRbqYrIDMxyNy9PTqa0tc01dN8XaLLpNq0MTPtmMCHbjcAd2PY0/x1bzS32hmGGSRUuDuKKTt+ZetauPuSutU0c1Ksva0pKWji733+1v8AoL4vgi0bw22n6d5qm7u1UFpCzHHXk/RaZ4C82y1bV9IuZGd4ZFddxz0OD+hFS+L7e91DxRpVtZLtEO6fzZEJjDZyM/go/Oq9lDqVj8QrW5v9s/2xdsksEZCDIxz6HKim7qpzJaLQiLUsI4Nq8k5ed09PwRR8MaVBrF1rZvJLgtDKRGUlZduS3+AqvBq18PAF032mQypdLAshb5whGSM9e1WvDd8+jXWsi6sr52nlJjEcBIOC3+IqGDQ9Q/4QS5hNu4uXuVnWEj5ygGOnrz09qzV+X3d9Trbj7T941y3hb7tf+CLrtkmg2Gi6hp0txHdTFfMYykh8qG5H41a12O2uPiG8GoTmKzMCsf3pjAOwY57c1BrM8uv2OjafY2V4LiAr5vmxFVTChep7cZrRvtPW8+JDm5tDNZm3HzPGTGSI/Xp1oau9NtDJT5UnVfvcs/XdW/4BV8OSSr/wlENvPLPpcUEggkZiwDAHGD9M9Ko+F7bRbvTIzqd6VvnkK7GuWUkcbcDNaWk2k1pqviuzhgmSzNvKYk2naT22++D2qt4VvbPTdJSK+0u6a7WRn3iy3nHGOT9Kcd1fz3Ccrqbp7vl23+Hr+pY8X/uvEGnJqhnXQhGsZ8tjgMAQdxHOenvitvw/pg0+S5ktr83Om3HzW8RJbYc9Q2fqKi1nU57XUYkvNPNzolxCGdlhLuGIzhhng57Vn+B7eeG61R4oZ4NIds26Tgg7s9gfbOfwraCSqq39f8A5XzSwq1tZLtZ6/hLv5HW1ma9qTafaKLaPz764cQ2sA6ySHp+A6k9gDVq/vbfT7KW6vJBFBEu5mP8AnrSeENJuLm8PiDWImjuZFKWds/W2iPc/7bdT6DA9a661TlVlucN1Tj7Sey/F9v8AM2fC2jLoekR2xk865YmW4nI5llblm/oPQAVrUUVxnkzm5ycpbsKKKKCQridd0e40O8m1bRYXmspW33thGMkHvLEP73qvfqOevbUUbao2o1pUZXW3VdzkbC9gv7SO6spllgkGVdD1/wA+lTtknkk1Brfhqe2u5dU8MmOK5kO64snOIbn3/wBh/wDaHB7+tVdJ1eDUHkgKyW19F/rrScbZY/w7j3GQa7KdZS0e56S5akeent+K9f8AM0gWH8RoGR0JFFFb2QrIASO5pQSOhNJRRYLIXJxjtSZOMA4ooosFgy3940nfPeloosMCSepJFGTjGTj0ooosFgyfU0Fm/vH86KKLIVkAJBzk5qvqF5b2FpJdXsyxQRjLO5/zz7VV1bV4NPeOELJc30vENpAN0kh+nYe5wBVrRfDU9zdxan4mMclzGd1vZId0NsfX/bf/AGug7etYVayjpHccuWnHnqaL8X6f5lbQdIuNdvIdW1qBoLKFt9lYSDkntLKP73ovbqeenb0UVx6t3Z5tetKtK70XRdgooooMQooooAKKKKACsnX/AA9Ya4ifa42S4i5huYW2SxH/AGWH8untWtRQ1cqE5U5c0XZnBXEWvaEcXkDaxYL/AMvNquJ0H+3H/F9V/KrWmatY6pGWsbmOUrwyA4dT6Mp5B+tdnWPrXhnSdYcS3tov2lfu3ERMcq/R1wa0jWnHzO6GMjL+Krea/wAv8rFGiqUvhnWrIk6TrS3MY6Q6lFuI/wC2iYP5g1VkudetOL/w9NKo/wCWljOkoP8AwE7W/SuiOJi99Dpi4T+CSfzt+djXorCfxPZQf8fsGo2Z7+fZSLj8QCKb/wAJj4dH3tXtU9nYqf1q1Wg+qNFRqPaLN+isD/hMfDpHy6vav7IxY/pTk8T2U3Flb6jeHsILKVs/iQBR7an/ADIHQqLeLN2ishLjXrw4sfD00SnpJfTpEP8Avkbm/SrUXhnW70g6trSW0feHTYtpP/bR8n8gKh4mK21M5OEPjkl+P5XG6pq1jpcYa+uUiLcKvV3Poqjkn6VXgi17XeLKA6PYN/y83SZnYf7EX8P1b8q6TRfDOk6O5lsrRftJ+9cSkySt9XbJrZrCdaUtNjmnjIx/hK/m/wDL/O5k6D4fsNERzaRs9zL/AK65mbfLKf8AaY/y6VrUUVkcM5ym+aTuwooooJCiiigD/9k=" alt="Kellen Cortadores"></div>
+      <div class="nums">
+        <div>💗 <b id="nProd">0</b> achadinhos</div>
+        <div>🌷 <b id="nTemas">0</b> temas</div>
+      </div>
     </div>
-    <section id="produtos"><div class="section-head"><div><h2>Nossos achadinhos</h2><p>Ideias escolhidas com carinho para sua cozinha.</p></div><input class="search" id="search" type="search" placeholder="Buscar um produto..." aria-label="Buscar produtos"></div><div class="products" id="productGrid"></div></section>
-    <aside class="tip" id="sobre"><div class="tip-icon">💌</div><div><h3>Uma vitrine feita com carinho</h3><p>O Achadinhos da Kellen reúne sugestões de produtos para quem ama confeitaria e cozinha criativa. Os links levam às lojas parceiras; preços, estoque e condições podem mudar.</p></div></aside>
-  </main>
-  <footer><strong>Achadinhos da Kellen 🌷</strong><p>Inspiração e praticidade para sua cozinha criativa.</p><small>Esta página pode conter links de afiliados. Podemos receber comissão por compras elegíveis, sem custo adicional para você.</small></footer>
-  <script>
-    /*
-      COMO CADASTRAR PRODUTOS E LINKS:
-      - Edite os itens da lista products abaixo.
-      - Para cada produto, informe nome, categoria, descrição e imagem.
-      - Cole seu link de afiliada no campo link (mantenha as aspas).
-      - Categorias: cortadores, eletros, utensilios, formas, texteis, embalagens, organizacao.
-      As fotos são ilustrativas. Troque a URL de imagem pela foto do produto anunciado, se desejar.
-    */
-    const products = [
-      {name:"Cortadores para biscoitos",category:"cortadores",description:"Modelos para criar biscoitos em formatos especiais e cheios de personalidade.",image:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=85",emoji:"🍪",link:""},
-      {name:"Batedeira para suas receitas",category:"eletros",description:"Uma ajudinha para preparar massas, cremes e coberturas com praticidade.",image:"https://images.unsplash.com/photo-1578643463396-0997cb5328c1?auto=format&fit=crop&w=900&q=85",emoji:"🥣",link:""},
-      {name:"Espátulas e utensílios",category:"utensilios",description:"Acessórios úteis para misturar, raspar, espalhar e dar acabamento.",image:"https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",emoji:"🥄",link:""},
-      {name:"Formas e moldes",category:"formas",description:"Opções para bolos, doces, biscoitos e outras criações deliciosas.",image:"https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=85",emoji:"🧁",link:""},
-      {name:"Panos de cozinha",category:"texteis",description:"Um toque bonito e funcional para deixar o cantinho de confeitar acolhedor.",image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85",emoji:"🧺",link:""},
-      {name:"Caixas e embalagens",category:"embalagens",description:"Ideias para embalar, apresentar e presentear suas delícias com charme.",image:"https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=900&q=85",emoji:"🎀",link:""},
-      {name:"Potes e organizadores",category:"organizacao",description:"Mais praticidade para guardar ingredientes e manter tudo à mão.",image:"https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=900&q=85",emoji:"🤎",link:""}
-    ];
-    const categoryNames={cortadores:"Cortadores e carimbos",eletros:"Batedeiras e eletros",utensilios:"Utensílios",formas:"Formas e moldes",texteis:"Panos e aventais",embalagens:"Embalagens",organizacao:"Organização"};
-    const grid=document.getElementById("productGrid"),search=document.getElementById("search");let selectedCategory="todas";
-    function renderProducts(){
-      const term=search.value.trim().toLocaleLowerCase("pt-BR");
-      const visible=products.filter(p=>(selectedCategory==="todas"||p.category===selectedCategory)&&(p.name+" "+p.description+" "+(categoryNames[p.category]||"")).toLocaleLowerCase("pt-BR").includes(term));
-      grid.innerHTML="";
-      if(!visible.length){grid.innerHTML='<div class="empty">Nenhum produto encontrado. Tente outra busca ou categoria. 🌷</div>';return;}
-      visible.forEach(p=>{
-        const card=document.createElement("article");card.className="product";
-        const art=document.createElement("div");art.className="product-art";
-        const img=document.createElement("img");img.src=p.image;img.alt=p.name;img.loading="lazy";img.onerror=()=>{art.innerHTML='<div style="height:100%;display:grid;place-items:center;font-size:58px">'+(p.emoji||"🌷")+'</div>';};art.append(img);
-        const body=document.createElement("div");body.className="product-body";
-        const tag=document.createElement("span");tag.className="tag";tag.textContent=categoryNames[p.category]||p.category;
-        const title=document.createElement("h3");title.textContent=p.name;
-        const desc=document.createElement("p");desc.textContent=p.description;
-        const link=document.createElement("a");link.className="product-link"+(p.link?"":" disabled");link.textContent=p.link?"VER PRODUTO ↗":"LINK EM BREVE";
-        if(p.link){link.href=p.link;link.target="_blank";link.rel="noopener noreferrer sponsored";}else{link.href="#";link.addEventListener("click",e=>{e.preventDefault();alert("Adicione seu link de afiliada neste produto na lista products do código da página.");});}
-        body.append(tag,title,desc,link);card.append(art,body);grid.append(card);
-      });
-    }
-    document.querySelectorAll(".category").forEach(button=>button.addEventListener("click",()=>{document.querySelector(".category.active")?.classList.remove("active");button.classList.add("active");selectedCategory=button.dataset.category;renderProducts();document.getElementById("produtos").scrollIntoView({behavior:"smooth",block:"start"});}));
-    search.addEventListener("input",renderProducts);renderProducts();
-  </script>
+    <div class="bio">
+      <h1>Achadinhos da Kellen</h1>
+      <p>Utensílios e ideias para confeitar com carinho 💗<br>Toque na foto e veja no Mercado Livre.</p>
+    </div>
+    <div class="onda" aria-hidden="true"><svg class="o1" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q150 0 300 22T600 22T900 22T1200 22V44H0Z"/></svg><svg class="o2" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q150 0 300 22T600 22T900 22T1200 22V44H0Z"/></svg></div>
+  </div>
+  <nav class="destaques" id="destaques" aria-label="Filtrar por tema"></nav>
+</header>
+
+<div class="barra">
+  <input class="busca" id="q" type="search" placeholder="Buscar achadinho..." aria-label="Buscar por nome" autocomplete="off">
+</div>
+
+<main class="feed" id="feed"></main>
+
+<footer>
+  <strong>Kellen Cortadores 💗</strong>
+  Os links levam ao Mercado Livre. Preços e estoque podem mudar.<br>
+  Esta página contém links de afiliada: posso receber uma comissão por compras elegíveis, sem custo extra para você.
+</footer>
+
+</div>
+
+<script>
+/*
+  Esta página é gerada pelo gerenciar_achadinhos.py. Não edite à mão: mudanças aqui são sobrescritas.
+  Os temas aparecem sozinhos, só os que têm produto.
+*/
+const TEMAS = {
+  "novos": {
+    "nome": "Novidades",
+    "icone": "🌷"
+  },
+  "cortadores": {
+    "nome": "Cortadores e carimbos",
+    "icone": "🍪"
+  },
+  "eletros": {
+    "nome": "Batedeiras e eletros",
+    "icone": "🥣"
+  },
+  "utensilios": {
+    "nome": "Utensílios",
+    "icone": "🥄"
+  },
+  "formas": {
+    "nome": "Formas e moldes",
+    "icone": "🧁"
+  },
+  "texteis": {
+    "nome": "Panos e aventais",
+    "icone": "🧺"
+  },
+  "embalagens": {
+    "nome": "Embalagens",
+    "icone": "🎀"
+  },
+  "organizacao": {
+    "nome": "Organização",
+    "icone": "🤎"
+  }
+};
+
+const PRODUTOS = [
+  {
+    "nome": "Batedeira KitchenAid Artisan KEA33 Empire Red 127V",
+    "tema": "eletros",
+    "foto": "imagens/batedeira-kitchenaid-artisan-kea33-empire-red-127v.jpg",
+    "preco": "",
+    "link": "https://meli.la/1vXKcHw"
+  },
+  {
+    "nome": "Batedeira Arno Planetaria Bake\nEasy KM14 Marfim 220",
+    "tema": "eletros",
+    "foto": "imagens/batedeira-arno-planetaria-bake-easy-km14-marfim-22.jpg",
+    "preco": "",
+    "link": "https://meli.la/1sBWUMo"
+  },
+  {
+    "nome": "Batedeira Planetaria, Mondial, 700W - BP-03-P",
+    "tema": "eletros",
+    "foto": "imagens/batedeira-planetaria-mondial-700w-bp-03-p.jpg",
+    "preco": "",
+    "link": "https://meli.la/2BQPkSu"
+  },
+  {
+    "nome": "Batedeira Planetaria Britania 900w Bbp900a",
+    "tema": "eletros",
+    "foto": "imagens/batedeira-planetaria-britania-900w-bbp900a.jpg",
+    "preco": "",
+    "link": "https://meli.la/2bJN12k"
+  },
+  {
+    "nome": "Kit 10 Potes 1 Litro Transparente Marmita Fitness Bpa Free Tampa Hermética Reutilizável Micro E Freezer Mantimentos ponte lar utilidades",
+    "tema": "utensilios",
+    "foto": "imagens/kit-10-potes-1-litro-transparente-marmita-fitness-.jpg",
+    "preco": "",
+    "link": "https://meli.la/2L19Gmx"
+  },
+  {
+    "nome": "Kit 2 Formas Silicone Antiaderente Reutilizável Air Fryer",
+    "tema": "formas",
+    "foto": "imagens/kit-2-formas-silicone-antiaderente-reutilizavel-ai.jpg",
+    "preco": "",
+    "link": "https://meli.la/1GCrXh1"
+  }
+];
+
+const $ = id => document.getElementById(id);
+const norm = s => (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const FUNDOS = ["#ffe3ee","#ffd1e3","#ffc2d9","#ffe9a8"];
+let tema = "todos", arrastou = false;
+
+function montarTemas(){
+  const usados = Object.keys(TEMAS).filter(k => PRODUTOS.some(p => p.tema === k));
+  $("nProd").textContent = PRODUTOS.length;
+  $("nTemas").textContent = usados.length;
+  const lista = [["todos","💗","Todos"], ...usados.map(k => [k, TEMAS[k].icone, TEMAS[k].nome])];
+  const box = $("destaques"); box.innerHTML = "";
+  lista.forEach(([k,ic,nome]) => {
+    const b = document.createElement("button");
+    b.className = "dt" + (k===tema ? " on" : "");
+    b.innerHTML = '<div class="aro"><i>'+ic+'</i></div><span></span>';
+    b.querySelector("span").textContent = nome;
+    b.onclick = () => { if(arrastou) return; tema = k; montarTemas(); render(); };
+    box.append(b);
+  });
+}
+
+/* arrastar com o mouse no computador (no celular já é com o dedo) */
+(function(){
+  const box = $("destaques"); let x0, s0, down = false;
+  box.addEventListener("pointerdown", e => { if(e.pointerType!=="mouse") return; down = true; arrastou = false; x0 = e.clientX; s0 = box.scrollLeft; });
+  window.addEventListener("pointermove", e => { if(!down) return; const d = e.clientX - x0; if(Math.abs(d) > 5) arrastou = true; box.scrollLeft = s0 - d; });
+  window.addEventListener("pointerup", () => { down = false; setTimeout(() => arrastou = false, 0); });
+})();
+
+function render(){
+  const t = norm($("q").value.trim());
+  const vis = PRODUTOS.filter(p => (tema==="todos" || p.tema===tema) && norm(p.nome).includes(t));
+  const g = $("feed"); g.innerHTML = "";
+  if(!vis.length){ g.innerHTML = '<div class="vazio">Nada por aqui. Tente outra busca ou tema 💗</div>'; return; }
+  vis.forEach((p, n) => {
+    const a = document.createElement("a");
+    a.className = "post"; a.href = p.link; a.target = "_blank"; a.rel = "noopener noreferrer sponsored";
+    a.setAttribute("aria-label", p.nome);
+    const info = TEMAS[p.tema] || {nome:p.tema, icone:"🌷"};
+    const fd = document.createElement("div"); fd.className = "fundo"; fd.textContent = info.icone;
+    fd.style.background = FUNDOS[n % FUNDOS.length];
+    a.append(fd);
+    if(p.foto){ const im = new Image(); im.src = p.foto; im.alt = ""; im.loading = "lazy"; im.onerror = () => im.remove(); a.append(im); }
+    if(p.preco){ const pr = document.createElement("span"); pr.className = "preco"; pr.textContent = p.preco; a.append(pr); }
+    const nm = document.createElement("div"); nm.className = "nome"; nm.textContent = p.nome;
+    a.append(nm); g.append(a);
+  });
+}
+
+$("q").addEventListener("input", render);
+montarTemas(); render();
+</script>
 </body>
 </html>
