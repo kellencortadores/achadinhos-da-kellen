@@ -1,1 +1,93 @@
-
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Achadinhos da Kellen: uma seleção carinhosa de utensílios, acessórios e produtos para confeitaria e cozinha criativa.">
+  <meta name="theme-color" content="#f7eee6">
+  <title>Achadinhos da Kellen | Cozinha criativa & confeitaria</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root{--cream:#fbf7f2;--paper:#fffdfa;--rose:#ead4c8;--rose-dark:#bd8f7c;--brown:#62483d;--muted:#8d776c;--sage:#89977b;--line:#eee3da;--shadow:0 12px 32px rgba(92,65,51,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Georgia,'Times New Roman',serif}a{color:inherit}.topline{height:5px;background:linear-gradient(90deg,#d8b9a8,#f0dfd4,#aab49c)}
+    header{background:rgba(255,253,250,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}.nav{max-width:1160px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand-mark{width:45px;height:45px;border-radius:50%;background:#f1e2d8;display:grid;place-items:center;font-size:24px}.brand strong{display:block;font-size:19px}.brand small{font:11px Arial,sans-serif;color:var(--muted);letter-spacing:1.2px;text-transform:uppercase}nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;font:13px Arial,sans-serif;color:#735b50}nav a:hover{color:#b77e68}
+    .hero{max-width:1160px;margin:28px auto 24px;padding:0 22px}.hero-inner{min-height:340px;border-radius:24px;overflow:hidden;background:linear-gradient(100deg,rgba(54,39,32,.72),rgba(54,39,32,.12)),url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1800&q=85') center 52%/cover;display:flex;align-items:center;padding:45px 7%;color:white}.hero-copy{max-width:540px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#f4dfd1}h1{font-size:clamp(36px,6vw,60px);line-height:1.04;font-weight:normal;margin:13px 0}.hero p{font:15px/1.7 Arial,sans-serif;max-width:440px;color:#fff8f2}.hero-btn{display:inline-block;margin-top:12px;padding:13px 21px;border-radius:30px;background:#f5e5da;color:#62483d;text-decoration:none;font:bold 12px Arial,sans-serif;letter-spacing:.3px}.hero-btn:hover{background:#fff}
+    main{max-width:1160px;margin:auto;padding:0 22px 55px}.intro{text-align:center;margin:42px auto 26px;max-width:650px}.script{font-style:italic;color:#b17e6b;font-size:19px}h2{font-size:30px;font-weight:normal;margin:7px 0 10px}.intro p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.category{padding:0;border:1px solid var(--line);background:var(--paper);border-radius:17px;overflow:hidden;text-align:left;cursor:pointer;transition:.2s;box-shadow:0 3px 12px rgba(92,65,51,.025);color:var(--brown)}.category:hover,.category.active{transform:translateY(-3px);border-color:#d5b6a5;box-shadow:var(--shadow)}.category.active .category-name{background:#fff4ec}.category img{display:block;width:100%;height:125px;object-fit:cover;background:#f1e2d8}.category-name{display:block;padding:12px 13px 14px;font:13px Arial,sans-serif;font-weight:600;min-height:43px}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:54px 0 18px}.section-head h2{margin:0}.section-head p{font:13px Arial,sans-serif;color:var(--muted);margin:7px 0 0}.search{width:min(290px,100%);border:1px solid var(--line);background:white;border-radius:30px;padding:12px 16px;font:13px Arial,sans-serif;color:var(--brown);outline:none}.search:focus{border-color:var(--rose-dark)}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.product{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 5px 20px rgba(92,65,51,.035);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.product:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.product-art{height:205px;position:relative;background:#f1e2d8;overflow:hidden}.product-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.product:hover .product-art img{transform:scale(1.04)}.product-body{padding:17px;display:flex;flex-direction:column;flex:1}.tag{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#a77b69}.product h3{font-size:19px;font-weight:normal;margin:8px 0}.product p{font:13px/1.55 Arial,sans-serif;color:var(--muted);margin:0 0 17px}.product-link{margin-top:auto;display:block;text-align:center;background:var(--sage);color:white;border-radius:24px;padding:12px;text-decoration:none;font:bold 12px Arial,sans-serif;letter-spacing:.4px}.product-link:hover{background:#78866b}.product-link.disabled{background:#e8ded6;color:#806b5f}.empty{grid-column:1/-1;text-align:center;padding:36px 15px;color:var(--muted);font:14px Arial,sans-serif;background:#fffdfa;border:1px dashed #dfcfc4;border-radius:16px}
+    .tip{margin:45px 0 0;padding:26px;border-radius:18px;background:#f0e7df;display:flex;align-items:center;gap:18px}.tip-icon{font-size:35px}.tip h3{font-size:21px;font-weight:normal;margin:0 0 6px}.tip p{font:13px/1.6 Arial,sans-serif;color:#806b5f;margin:0}footer{background:#6b5145;color:#fff7f0;text-align:center;padding:30px 20px}footer strong{font-size:20px;font-weight:normal}footer p{font:12px/1.6 Arial,sans-serif;color:#eadbd2;max-width:650px;margin:10px auto}footer small{font:11px Arial,sans-serif;color:#d8c5ba}
+    @media(max-width:760px){.nav{align-items:flex-start}.nav nav{justify-content:flex-end;gap:10px 14px}.nav nav a{font-size:12px}.hero-inner{min-height:300px;padding:32px 8%}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}.category img{height:115px}}
+    @media(max-width:520px){.nav{padding:11px 15px;flex-wrap:wrap}.nav nav{width:100%;justify-content:space-between}.hero,main{padding-left:15px;padding-right:15px}.hero{margin-top:15px}.hero-inner{min-height:320px}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.products{grid-template-columns:1fr}.product-art{height:220px}.tip{align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header><div class="nav">
+    <a class="brand" href="#inicio"><span class="brand-mark">🌷</span><span><strong>Achadinhos da Kellen</strong><small>cozinha criativa & confeitaria</small></span></a>
+    <nav aria-label="Navegação principal"><a href="#categorias">Categorias</a><a href="#produtos">Achadinhos</a><a href="#sobre">Sobre a página</a></nav>
+  </div></header>
+  <section class="hero" id="inicio"><div class="hero-inner"><div class="hero-copy">
+    <div class="eyebrow">Um carinho para sua cozinha</div><h1>Pequenos achados,<br>grandes criações.</h1>
+    <p>Uma seleção especial de utensílios, acessórios e ideias para deixar seus momentos de confeitaria ainda mais gostosos e criativos.</p>
+    <a class="hero-btn" href="#categorias">ENCONTRE SEU PRÓXIMO ACHADINHO</a>
+  </div></div></section>
+  <main>
+    <section class="intro" id="categorias"><div class="script">Feito para quem ama criar</div><h2>Explore por categoria</h2><p>Inspirações e produtos para facilitar sua rotina e dar vida às suas delícias.</p></section>
+    <div class="categories" id="categoryList">
+      <button class="category active" data-category="todas"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="Mesa com ingredientes e preparos"><span class="category-name">Todos os achadinhos</span></button>
+      <button class="category" data-category="cortadores"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80" alt="Biscoitos caseiros decorados"><span class="category-name">Cortadores e carimbos</span></button>
+      <button class="category" data-category="eletros"><img src="https://images.unsplash.com/photo-1578643463396-0997cb5328c1?auto=format&fit=crop&w=700&q=80" alt="Batedeira de cozinha"><span class="category-name">Batedeiras e eletros</span></button>
+      <button class="category" data-category="utensilios"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=80" alt="Utensílios de cozinha"><span class="category-name">Utensílios</span></button>
+      <button class="category" data-category="formas"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes e formas de confeitaria"><span class="category-name">Formas e moldes</span></button>
+      <button class="category" data-category="texteis"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80" alt="Cozinha acolhedora em tons neutros"><span class="category-name">Panos e aventais</span></button>
+      <button class="category" data-category="embalagens"><img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=700&q=80" alt="Presentes embalados com cuidado"><span class="category-name">Embalagens</span></button>
+      <button class="category" data-category="organizacao"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=700&q=80" alt="Cozinha organizada"><span class="category-name">Organização</span></button>
+    </div>
+    <section id="produtos"><div class="section-head"><div><h2>Nossos achadinhos</h2><p>Ideias escolhidas com carinho para sua cozinha.</p></div><input class="search" id="search" type="search" placeholder="Buscar um produto..." aria-label="Buscar produtos"></div><div class="products" id="productGrid"></div></section>
+    <aside class="tip" id="sobre"><div class="tip-icon">💌</div><div><h3>Uma vitrine feita com carinho</h3><p>O Achadinhos da Kellen reúne sugestões de produtos para quem ama confeitaria e cozinha criativa. Os links levam às lojas parceiras; preços, estoque e condições podem mudar.</p></div></aside>
+  </main>
+  <footer><strong>Achadinhos da Kellen 🌷</strong><p>Inspiração e praticidade para sua cozinha criativa.</p><small>Esta página pode conter links de afiliados. Podemos receber comissão por compras elegíveis, sem custo adicional para você.</small></footer>
+  <script>
+    /*
+      COMO CADASTRAR PRODUTOS E LINKS:
+      - Edite os itens da lista products abaixo.
+      - Para cada produto, informe nome, categoria, descrição e imagem.
+      - Cole seu link de afiliada no campo link (mantenha as aspas).
+      - Categorias: cortadores, eletros, utensilios, formas, texteis, embalagens, organizacao.
+      As fotos são ilustrativas. Troque a URL de imagem pela foto do produto anunciado, se desejar.
+    */
+    const products = [
+      {name:"Cortadores para biscoitos",category:"cortadores",description:"Modelos para criar biscoitos em formatos especiais e cheios de personalidade.",image:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=85",emoji:"🍪",link:""},
+      {name:"Batedeira para suas receitas",category:"eletros",description:"Uma ajudinha para preparar massas, cremes e coberturas com praticidade.",image:"https://images.unsplash.com/photo-1578643463396-0997cb5328c1?auto=format&fit=crop&w=900&q=85",emoji:"🥣",link:""},
+      {name:"Espátulas e utensílios",category:"utensilios",description:"Acessórios úteis para misturar, raspar, espalhar e dar acabamento.",image:"https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",emoji:"🥄",link:""},
+      {name:"Formas e moldes",category:"formas",description:"Opções para bolos, doces, biscoitos e outras criações deliciosas.",image:"https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=85",emoji:"🧁",link:""},
+      {name:"Panos de cozinha",category:"texteis",description:"Um toque bonito e funcional para deixar o cantinho de confeitar acolhedor.",image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85",emoji:"🧺",link:""},
+      {name:"Caixas e embalagens",category:"embalagens",description:"Ideias para embalar, apresentar e presentear suas delícias com charme.",image:"https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=900&q=85",emoji:"🎀",link:""},
+      {name:"Potes e organizadores",category:"organizacao",description:"Mais praticidade para guardar ingredientes e manter tudo à mão.",image:"https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=900&q=85",emoji:"🤎",link:""}
+    ];
+    const categoryNames={cortadores:"Cortadores e carimbos",eletros:"Batedeiras e eletros",utensilios:"Utensílios",formas:"Formas e moldes",texteis:"Panos e aventais",embalagens:"Embalagens",organizacao:"Organização"};
+    const grid=document.getElementById("productGrid"),search=document.getElementById("search");let selectedCategory="todas";
+    function renderProducts(){
+      const term=search.value.trim().toLocaleLowerCase("pt-BR");
+      const visible=products.filter(p=>(selectedCategory==="todas"||p.category===selectedCategory)&&(p.name+" "+p.description+" "+(categoryNames[p.category]||"")).toLocaleLowerCase("pt-BR").includes(term));
+      grid.innerHTML="";
+      if(!visible.length){grid.innerHTML='<div class="empty">Nenhum produto encontrado. Tente outra busca ou categoria. 🌷</div>';return;}
+      visible.forEach(p=>{
+        const card=document.createElement("article");card.className="product";
+        const art=document.createElement("div");art.className="product-art";
+        const img=document.createElement("img");img.src=p.image;img.alt=p.name;img.loading="lazy";img.onerror=()=>{art.innerHTML='<div style="height:100%;display:grid;place-items:center;font-size:58px">'+(p.emoji||"🌷")+'</div>';};art.append(img);
+        const body=document.createElement("div");body.className="product-body";
+        const tag=document.createElement("span");tag.className="tag";tag.textContent=categoryNames[p.category]||p.category;
+        const title=document.createElement("h3");title.textContent=p.name;
+        const desc=document.createElement("p");desc.textContent=p.description;
+        const link=document.createElement("a");link.className="product-link"+(p.link?"":" disabled");link.textContent=p.link?"VER PRODUTO ↗":"LINK EM BREVE";
+        if(p.link){link.href=p.link;link.target="_blank";link.rel="noopener noreferrer sponsored";}else{link.href="#";link.addEventListener("click",e=>{e.preventDefault();alert("Adicione seu link de afiliada neste produto na lista products do código da página.");});}
+        body.append(tag,title,desc,link);card.append(art,body);grid.append(card);
+      });
+    }
+    document.querySelectorAll(".category").forEach(button=>button.addEventListener("click",()=>{document.querySelector(".category.active")?.classList.remove("active");button.classList.add("active");selectedCategory=button.dataset.category;renderProducts();document.getElementById("produtos").scrollIntoView({behavior:"smooth",block:"start"});}));
+    search.addEventListener("input",renderProducts);renderProducts();
+  </script>
+</body>
+</html>
